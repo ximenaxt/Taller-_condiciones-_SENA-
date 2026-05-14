@@ -1,0 +1,18 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center; /* Centrado horizontal */
+    align-items: center;     /* Centrado vertical */
+    font-family: Arial, sans-serif;
+    background-color: rgb(2, 212, 244); /* Un color de fondo suave  pero ami gusto en este caso azul*/
+}
+
+/* Estilo para los mensajes */
+h1 {
+    padding: 20px 40px;
+    border-radius: 10px;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    color: #333;
+}
